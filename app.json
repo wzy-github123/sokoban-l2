@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "app_id": "com.wenzh.sokoban-l2",
+  "version": "0.1.0",
+  "threading": "none",
+  "title": "Sokoban L2",
+  "sources": [
+    "main.cpp"
+  ],
+  "requirements": {
+    "schema_version": 1,
+    "display": {
+      "layouts": [
+        "landscape"
+      ],
+      "min_width": 320,
+      "min_height": 240
+    },
+    "required": [
+      "input.touch"
+    ],
+    "optional": [
+      "audio.output"
+    ],
+    "any_of": [],
+    "services": {}
+  },
+  "asset_manifest": "assets/manifest.json",
+  "launch_asset": "launch"
+}

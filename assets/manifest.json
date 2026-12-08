@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "name": "wall",
+      "format": "png",
+      "path": "wall.png"
+    },
+    {
+      "name": "crate",
+      "format": "png",
+      "path": "crate.png"
+    },
+    {
+      "name": "crate.on",
+      "format": "png",
+      "path": "crate_on.png"
+    },
+    {
+      "name": "player",
+      "format": "png",
+      "path": "player.png"
+    },
+    {
+      "name": "ground",
+      "format": "png",
+      "path": "ground.png"
+    },
+    {
+      "name": "goal",
+      "format": "png",
+      "path": "goal.png"
+    },
+    {
+      "name": "launch",
+      "format": "png",
+      "path": "player.png"
+    },
+    {
+      "name": "background",
+      "format": "png",
+      "path": "background.png"
+    }
+  ]
+}
